@@ -16,21 +16,21 @@ I'm a passionate Web Developer and MCS graduate who enjoys building modern, resp
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind](https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind" />
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
 ### Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb](https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb" />
+</p>
 
 ---
 
