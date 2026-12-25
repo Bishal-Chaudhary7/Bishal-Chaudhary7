@@ -13,7 +13,7 @@
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 ### Frontend Development
 
@@ -51,7 +51,7 @@
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution
 
 <div align="center">
   <img
@@ -63,7 +63,7 @@
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="left">
   <a href="https://github.com/Bishal-Chaudhary7">
