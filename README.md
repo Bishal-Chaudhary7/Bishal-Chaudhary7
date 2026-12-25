@@ -48,7 +48,7 @@ I'm a passionate Web Developer and MCS graduate who enjoys building modern, resp
 &#x20; \<a href="[https://github.com/Bishal-Chaudhary7](https://github.com/Bishal-Chaudhary7)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 &#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)">
+&#x20; \<a [href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)](https://www.instagram.com/mr.bizzzz07/)](https://www.linkedin.com/in/bishal-chaudhary7/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
 &#x20; \</a>
 \</p>
