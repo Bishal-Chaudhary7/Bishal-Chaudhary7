@@ -1,10 +1,11 @@
-# 👋 Hey, I'm Bishal Chaudhary!
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Bishal+Chaudhary!;Web+Developer;Building+modern+web+experiences" alt="Typing SVG" />
+</div>
+<p align="left">
+   A passionate Web Developer and MCS graduate focused on building modern, responsive, and user-friendly web applications.
+</p>
 
-### 💻 Web Developer | JavaScript | React.js | Next.js | Node.js | TypeScript
-
-I'm a passionate Web Developer and MCS graduate who enjoys building modern, responsive, and user-friendly web applications. I love turning ideas into functional digital experiences and continuously improving my development skills.
-
-- Completed my **MCS Degree**
+- Completed **MCS Degree**
 - Exploring advanced Next.js, TypeScript, and backend development
 - Experienced in building web applications using React.js and Next.js
 - Interested in Full Stack Web Development
@@ -53,21 +54,24 @@ I'm a passionate Web Developer and MCS graduate who enjoys building modern, resp
 
 ## 🤝 Connect With Me
 
-\<p>
-&#x20; \<a href="https://github.com/Bishal-Chaudhary7">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a [href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)](https://www.instagram.com/mr.bizzzz07/)](https://www.linkedin.com/in/bishal-chaudhary7/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://github.com/Bishal-Chaudhary7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/bishal-chaudhary7/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/mr.bizzzz07/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
-📧 **Email:** bibaschy26587@gmail.com
+📧: bibaschy26587@gmail.com
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; 💙 Thanks for visiting my profile!
-&#x20; \<br/>
-&#x20; \<b>Let's build something amazing together.\</b>
-\</p>
+&#x20; <br/>
+&#x20; <b>Let's build something amazing together.</b>
+</p>
