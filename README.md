@@ -4,11 +4,11 @@
 
 I'm a passionate Web Developer and MCS graduate who enjoys building modern, responsive, and user-friendly web applications. I love turning ideas into functional digital experiences and continuously improving my development skills.
 
-- 🎓 Completed my **MCS Degree**
-- 🌱 Exploring advanced Next.js, TypeScript, and backend development
-- 💻 Experienced in building web applications using React.js and Next.js
-- 🚀 Interested in Full Stack Web Development
-- 📍 Based in Nepal
+- Completed my **MCS Degree**
+- Exploring advanced Next.js, TypeScript, and backend development
+- Experienced in building web applications using React.js and Next.js
+- Interested in Full Stack Web Development
+- Based in Nepal
 
 ---
 
@@ -17,35 +17,44 @@ I'm a passionate Web Developer and MCS graduate who enjoys building modern, resp
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind" />
+  <img title="HTML5" height="40" src="https://skillicons.dev/icons?i=html" />
+  <img title="CSS3" height="40" src="https://skillicons.dev/icons?i=css" />
+  <img title="JavaScript" height="40" src="https://skillicons.dev/icons?i=js" />
+  <img title="React.js" height="40" src="https://skillicons.dev/icons?i=react" />
+  <img title="Next.js" height="40" src="https://skillicons.dev/icons?i=nextjs" />
+  <img title="TypeScript" height="40" src="https://skillicons.dev/icons?i=ts" />
+  <img title="Tailwind CSS" height="40" src="https://skillicons.dev/icons?i=tailwind" />
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img title="Node.js" height="40" src="https://skillicons.dev/icons?i=nodejs" />
+  <img title="Express.js" height="40" src="https://skillicons.dev/icons?i=express" />
+  <img title="NestJS" height="40" src="https://skillicons.dev/icons?i=nestjs" />
+  <img title="Python" height="40" src="https://skillicons.dev/icons?i=python" />
+  <img title="FastAPI" height="40" src="https://skillicons.dev/icons?i=fastapi" />
 </p>
 
 ### Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb" />
+  <img title="Git" height="40" src="https://skillicons.dev/icons?i=git" />
+  <img title="GitHub" height="40" src="https://skillicons.dev/icons?i=github" />
+  <img title="VS Code" height="40" src="https://skillicons.dev/icons?i=vscode" />
+  <img title="Postman" height="40" src="https://skillicons.dev/icons?i=postman" />
+  <img title="MongoDB" height="40" src="https://skillicons.dev/icons?i=mongodb" />
+  <img title="Insomnia" height="40" src="https://skillicons.dev/icons?i=insomnia" />
+  <img title="DBeaver" height="40" src="https://skillicons.dev/icons?i=dbeaver" />
 </p>
 
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Bishal-Chaudhary7&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Bishal-Chaudhary7\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Bishal-Chaudhary7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Bishal-Chaudhary7\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Bishal-Chaudhary7&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Bishal-Chaudhary7\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
 \<p>
-&#x20; \<a href="[https://github.com/Bishal-Chaudhary7](https://github.com/Bishal-Chaudhary7)">
+&#x20; \<a href="https://github.com/Bishal-Chaudhary7">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 &#x20; \</a>
 &#x20; \<a [href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)](https://www.instagram.com/mr.bizzzz07/)](https://www.linkedin.com/in/bishal-chaudhary7/)">
@@ -53,7 +62,7 @@ I'm a passionate Web Developer and MCS graduate who enjoys building modern, resp
 &#x20; \</a>
 \</p>
 
-📧 **Email:** [YOUR_EMAIL@gmail.com](mailto\:YOUR_EMAIL@gmail.com)
+📧 **Email:** bibaschy26587@gmail.com
 
 ---
 
