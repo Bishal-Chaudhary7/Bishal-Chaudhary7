@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Bishal+Chaudhary!;Web+Developer;Building+modern+web+experiences" alt="Typing SVG" />
 </div>
-<p align="left">
+<p align="center">
    A passionate Web Developer and MCS graduate focused on building modern, responsive, and user-friendly web applications.
 </p>
 
@@ -49,6 +49,25 @@
   <img title="DBeaver" height="40" src="https://skillicons.dev/icons?i=dbeaver" />
 </p>
 
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Bishal-Chaudhary7/Bishal-Chaudhary7/output/github-contribution-grid-snake-dark.svg">
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Bishal-Chaudhary7/Bishal-Chaudhary7/output/github-contribution-grid-snake.svg">
+
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Bishal-Chaudhary7/Bishal-Chaudhary7/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
 
 ---
 
